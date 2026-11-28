@@ -13,6 +13,7 @@ A responsive e-commerce product page built with HTML, CSS, and JavaScript.
 - Add and remove products from the cart
 - Quantity selector
 - Dynamic cart item counter
+- Dark mode support for desktop and mobile
 
 ## Technologies Used
 
