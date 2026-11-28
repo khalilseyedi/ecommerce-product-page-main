@@ -25,6 +25,8 @@ const lightBoxImage = document.querySelector('.lightBox-gallery .main-image img'
 const lightBoxThumbnails = document.querySelectorAll('.lightBox .thumbnail');
 const lightBoxNext = document.querySelector('.lightBox .lightBox-gallery .next');
 const lightBoxPrev = document.querySelector('.lightBox .lightBox-gallery .prev');
+const darkMode = document.querySelector('#darkMode');
+const lightMode = document.querySelector('#lightMode');
 
 const images = [
     './images/image-product-1.jpg',
@@ -97,6 +99,17 @@ cartIcon.addEventListener('click', () => {
         cart.classList.remove('active');
     }
     isCartOpen = !isCartOpen;
+})
+// dark mode
+darkMode.addEventListener('click', () => {
+    darkMode.classList.add('active');
+    lightMode.classList.add('active');
+    document.body.classList.add('dark-theme');
+})
+lightMode.addEventListener('click', () => {
+    darkMode.classList.remove('active');
+    lightMode.classList.remove('active');
+    document.body.classList.remove('dark-theme');
 })
 // add to cartButton
 addToCart.addEventListener('click', () => {
