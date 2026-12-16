@@ -440,8 +440,14 @@ button.next{
 .lightBox.active{
     display: flex;
 }
-.attribution { font-size: 0.6875rem; text-align: center; }
-.attribution a { color: hsl(228, 45%, 44%); }
+.attribution { 
+    font-size: 0.6875rem; text-align: center; 
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
 /* media query --------------------*/
 @media (min-width: 768px) {
     header .container-site {
